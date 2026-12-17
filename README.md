@@ -7,11 +7,26 @@ The application provides essential arithmetic functions, an interactive calculat
 
 ## 📸 App Screenshots
 
-<p align="center">
-  <img src="screenshots/calculator-home.png" width="230" alt="Calculator home screen" />
-  <img src="screenshots/calculator-result.png" width="230" alt="Calculator displaying a calculation result" />
-  <img src="screenshots/calculator-history.png" width="230" alt="Calculation history screen" />
-</p>
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="screenshots/calculator-home.png" height="360" alt="Calculator Home" />
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/calculator-result.png" height="360" alt="Calculation Result" />
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/calculator-history.png" height="360" alt="Calculation History" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Calculator Home</b></td>
+    <td align="center"><b>Calculation Result</b></td>
+    <td align="center"><b>Calculation History</b></td>
+  </tr>
+</table>
+  
 
 | Screen | Description |
 |---|---|
